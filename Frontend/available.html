@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Available Books</title>
+  <link rel="stylesheet" href="Styles.CSS">
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="available.html">Available Books</a></li>
+      <li><a href="borrowed.html">Borrowed Books</a></li>
+      <li><a href="Registration.html">Register / Chat</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <input type="text" id="searchInput" placeholder="Search books by Title or Author.....">
+    <section id="books-section">
+    <h2>Available Books</h2>
+    <div class="book-grid">
+        {% for book in books %}
+    <div class="book-card"><img src="https://covers.openlibrary.org/b/id/10958304-L.jpg"><h3>Atomic Habits</h3><p>James Clear</p><button class="borrow-btn">Borrow Now</button></div> 
+    <div class="book-card"><img src="https://covers.openlibrary.org/b/id/10556058-L.jpg"><h3>The Alchemist</h3><p>Paulo Coelho</p><button class="borrow-btn">Borrow Now</button></div>
+    <div class="book-card"><img src="https://covers.openlibrary.org/b/id/10041518-L.jpg"><h3>1984</h3><p>George Orwell</p><button class="borrow-btn">Borrow Now</button></div>
+    <div class="book-card"><img src="https://covers.openlibrary.org/b/id/10643855-L.jpg"><h3>To Kill a Mockingbird</h3><p>Harper Lee</p><button class="borrow-btn">Borrow Now</button></div>
+    <div class="book-card"><img src="https://covers.openlibrary.org/b/id/10423627-L.jpg"><h3>The Subtle Art of Not Giving a F*ck</h3><p>Mark Manson</p><button class="borrow-btn">Borrow Now</button></div>
+    <div class="book-card"><img src="https://covers.openlibrary.org/b/id/11112614-L.jpg"><h3>Becoming</h3><p>Michelle Obama</p><button class="borrow-btn">Borrow Now</button></div>
+    <div class="book-card"><img src="https://covers.openlibrary.org/b/id/10013961-L.jpg"><h3>Sapiens</h3><p>Yuval Noah Harari</p><button class="borrow-btn">Borrow Now</button></div>
+    <div class="book-card"><img src="https://covers.openlibrary.org/b/id/11093265-L.jpg"><h3>Educated</h3><p>Tara Westover</p><button class="borrow-btn">Borrow Now</button></div>
+    <div class="book-card"><img src="https://covers.openlibrary.org/b/id/8372421-L.jpg"><h3>The Power of Habit</h3><p>Charles Duhigg</p><button class="borrow-btn">Borrow Now</button></div>
+
+    <!-- 50 more -->
+    <div class="book-card"><img src="https://covers.openlibrary.org/b/id/11136598-L.jpg"><h3>Rich Dad Poor Dad</h3><p>Robert Kiyosaki</p><button class="borrow-btn">Borrow Now</button></div>
+    <div class="book-card"><img src="https://covers.openlibrary.org/b/id/10415088-L.jpg"><h3>The 48 Laws of Power</h3><p>Robert Greene</p><button class="borrow-btn">Borrow Now</button></div>
+    <div class="book-card"><img src="https://covers.openlibrary.org/b/id/10339258-L.jpg"><h3>Start With Why</h3><p>Simon Sinek</p><button class="borrow-btn">Borrow Now</button></div>
+    <div class="book-card"><img src="https://covers.openlibrary.org/b/id/9991086-L.jpg"><h3>The Four Agreements</h3><p>Don Miguel Ruiz</p><button class="borrow-btn">Borrow Now</button></div>
+    <div class="book-card"><img src="https://covers.openlibrary.org/b/id/10420582-L.jpg"><h3>Outliers</h3><p>Malcolm Gladwell</p><button class="borrow-btn">Borrow Now</button></div>
+    <div class="book-card"><img src="https://covers.openlibrary.org/b/id/10858709-L.jpg"><h3>Born a Crime</h3><p>Trevor Noah</p><button class="borrow-btn">Borrow Now</button></div>
+    <div class="book-card"><img src="https://covers.openlibrary.org/b/id/10416992-L.jpg"><h3>The Secret</h3><p>Rhonda Byrne</p><button class="borrow-btn">Borrow Now</button></div>
+      <div class="book-card"><img src="https://covers.openlibrary.org/b/id/10380156-L.jpg"><h3>Girl, Wash Your Face</h3><p>Rachel Hollis</p><button class="borrow-btn">Borrow Now</button></div>
+      <div class="book-card"><img src="https://covers.openlibrary.org/b/id/8281997-L.jpg"><h3>The Hunger Games</h3><p>Suzanne Collins</p><button class="borrow-btn">Borrow Now</button></div>
+      <div class="book-card"><img src="https://covers.openlibrary.org/b/id/10016469-L.jpg"><h3>Harry Potter and the Sorcerer’s Stone</h3><p>J.K. Rowling</p><button class="borrow-btn">Borrow Now</button></div>
+      <div class="book-card"><img src="https://covers.openlibrary.org/b/id/10412194-L.jpg"><h3>A Promised Land</h3><p>Barack Obama</p><button class="borrow-btn">Borrow Now</button></div>
+      <div class="book-card"><img src="https://covers.openlibrary.org/b/id/11014807-L.jpg"><h3>Can’t Hurt Me</h3><p>David Goggins</p><button class="borrow-btn">Borrow Now</button></div>
+      <div class="book-card"><img src="https://covers.openlibrary.org/b/id/10482276-L.jpg"><h3>The 5 Love Languages</h3><p>Gary Chapman</p><button class="borrow-btn">Borrow Now</button></div>
+      <div class="book-card"><img src="https://covers.openlibrary.org/b/id/11019984-L.jpg"><h3>Verity</h3><p>Colleen Hoover</p><button class="borrow-btn">Borrow Now</button></div>
+      <div class="book-card"><img src="https://covers.openlibrary.org/b/id/10412827-L.jpg"><h3>The Midnight Library</h3><p>Matt Haig</p><button class="borrow-btn">Borrow Now</button></div>
+      <div class="book-card"><img src="https://covers.openlibrary.org/b/id/11108190-L.jpg"><h3>It Ends With Us</h3><p>Colleen Hoover</p><button class="borrow-btn">Borrow Now</button></div>
+
+      <!-- More books to reach 60 -->
+      <div class="book-card"><img src="https://covers.openlibrary.org/b/id/10566612-L.jpg"><h3>Reminders of Him</h3><p>Colleen Hoover</p><button class="borrow-btn">Borrow Now</button></div>
+      <div class="book-card"><img src="https://covers.openlibrary.org/b/id/10215334-L.jpg"><h3>Ugly Love</h3><p>Colleen Hoover</p><button class="borrow-btn">Borrow Now</button></div>
+      <div class="book-card"><img src="https://covers.openlibrary.org/b/id/10055453-L.jpg"><h3>The Book Thief</h3><p>Markus Zusak</p><button class="borrow-btn">Borrow Now</button></div>
+      <div class="book-card"><img src="https://covers.openlibrary.org/b/id/10902007-L.jpg"><h3>Before We Were Strangers</h3><p>Renée Carlino</p><button class="borrow-btn">Borrow Now</button></div>
+      <div class="book-card"><img src="https://covers.openlibrary.org/b/id/10325462-L.jpg"><h3>The Fault in Our Stars</h3><p>John Green</p><button class="borrow-btn">Borrow Now</button></div>
+      <div class="book-card"><img src="https://covers.openlibrary.org/b/id/10535689-L.jpg"><h3>Looking for Alaska</h3><p>John Green</p><button class="borrow-btn">Borrow Now</button></div>
+      <div class="book-card"><img src="https://covers.openlibrary.org/b/id/10374812-L.jpg"><h3>Percy Jackson: The Lightning Thief</h3><p>Rick Riordan</p><button class="borrow-btn">Borrow Now</button></div>
+      <div class="book-card"><img src="https://covers.openlibrary.org/b/id/10649629-L.jpg"><h3>The Maze Runner</h3><p>James Dashner</p><button class="borrow-btn">Borrow Now</button></div>
+      <div class="book-card"><img src="https://covers.openlibrary.org/b/id/10615976-L.jpg"><h3>Divergent</h3><p>Veronica Roth</p><button class="borrow-btn">Borrow Now</button></div>
+      <div class="book-card"><img src="https://covers.openlibrary.org/b/id/11221053-L.jpg"><h3>Twilight</h3><p>Stephenie Meyer</p><button class="borrow-btn">Borrow Now</button></div>
+
+      <!-- Final 10 -->
+      <div class="book-card"><img src="https://covers.openlibrary.org/b/id/10232841-L.jpg"><h3>The Help</h3><p>Kathryn Stockett</p><button class="borrow-btn">Borrow Now</button></div>
+      <div class="book-card"><img src="https://covers.openlibrary.org/b/id/11111052-L.jpg"><h3>The Girl on the Train</h3><p>Paula Hawkins</p><button class="borrow-btn">Borrow Now</button></div>
+      <div class="book-card"><img src="https://covers.openlibrary.org/b/id/10477266-L.jpg"><h3>Gone Girl</h3><p>Gillian Flynn</p><button class="borrow-btn">Borrow Now</button></div>
+      <div class="book-card"><img src="https://covers.openlibrary.org/b/id/10902250-L.jpg"><h3>The Silent Patient</h3><p>Alex Michaelides</p><button class="borrow-btn">Borrow Now</button></div>
+      <div class="book-card"><img src="https://covers.openlibrary.org/b/id/10908489-L.jpg"><h3>The House in the Cerulean Sea</h3><p>TJ Klune</p><button class="borrow-btn">Borrow Now</button></div>
+      <div class="book-card"><img src="https://covers.openlibrary.org/b/id/10962324-L.jpg"><h3>Project Hail Mary</h3><p>Andy Weir</p><button class="borrow-btn">Borrow Now</button></div>
+      <div class="book-card"><img src="https://covers.openlibrary.org/b/id/11201997-L.jpg"><h3>Where the Crawdads Sing</h3><p>Delia Owens</p><button class="borrow-btn">Borrow Now</button></div>
+      <div class="book-card"><img src="https://covers.openlibrary.org/b/id/10998392-L.jpg"><h3>Normal People</h3><p>Sally Rooney</p><button class="borrow-btn">Borrow Now</button></div>
+      <div class="book-card"><img src="https://covers.openlibrary.org/b/id/10976441-L.jpg"><h3>The Seven Husbands of Evelyn Hugo</h3><p>Taylor Jenkins Reid</p><button class="borrow-btn">Borrow Now</button></div>
+      <div class="book-card"><img src="https://covers.openlibrary.org/b/id/11213462-L.jpg"><h3>Daisy Jones & The Six</h3><p>Taylor Jenkins Reid</p><button class="borrow-btn">Borrow Now</button></div>
+      <div class="book-card"><img src="https://covers.openlibrary.org/b/id/8231856-L.jpg"><h3>The Martian</h3><p>Andy Weir</p><button class="borrow-btn">Borrow Now</button></div>
+<div class="book-card"><img src="https://covers.openlibrary.org/b/id/11311860-L.jpg"><h3>The Alchemist</h3><p>Paulo Coelho</p><button class="borrow-btn">Borrow Now</button></div>
+<div class="book-card"><img src="https://covers.openlibrary.org/b/id/8277896-L.jpg"><h3>Thinking, Fast and Slow</h3><p>Daniel Kahneman</p><button class="borrow-btn">Borrow Now</button></div>
+<div class="book-card"><img src="https://covers.openlibrary.org/b/id/8091016-L.jpg"><h3>Start with Why</h3><p>Simon Sinek</p><button class="borrow-btn">Borrow Now</button></div>
+<div class="book-card"><img src="https://covers.openlibrary.org/b/id/10503294-L.jpg"><h3>Rich Dad Poor Dad</h3><p>Robert T. Kiyosaki</p><button class="borrow-btn">Borrow Now</button></div>
+
+<div class="book-card"><img src="https://covers.openlibrary.org/b/id/8369250-L.jpg"><h3>Man’s Search for Meaning</h3><p>Viktor E. Frankl</p><button class="borrow-btn">Borrow Now</button></div>
+<div class="book-card"><img src="https://covers.openlibrary.org/b/id/11027265-L.jpg"><h3>Make Your Bed</h3><p>William H. McRaven</p><button class="borrow-btn">Borrow Now</button></div>
+<div class="book-card"><img src="https://covers.openlibrary.org/b/id/10535970-L.jpg"><h3>12 Rules for Life</h3><p>Jordan B. Peterson</p><button class="borrow-btn">Borrow Now</button></div>
+<div class="book-card"><img src="https://covers.openlibrary.org/b/id/10332595-L.jpg"><h3>Atomic Habits</h3><p>James Clear</p><button class="borrow-btn">Borrow Now</button></div>
+<div class="book-card"><img src="https://covers.openlibrary.org/b/id/8244151-L.jpg"><h3>Deep Work</h3><p>Cal Newport</p><button class="borrow-btn">Borrow Now</button></div>
+
+<div class="book-card"><img src="https://covers.openlibrary.org/b/id/10045178-L.jpg"><h3>The Power of Habit</h3><p>Charles Duhigg</p><button class="borrow-btn">Borrow Now</button></div>
+<div class="book-card"><img src="https://covers.openlibrary.org/b/id/9644867-L.jpg"><h3>Tools of Titans</h3><p>Tim Ferriss</p><button class="borrow-btn">Borrow Now</button></div>
+<div class="book-card"><img src="https://covers.openlibrary.org/b/id/11428412-L.jpg"><h3>Greenlights</h3><p>Matthew McConaughey</p><button class="borrow-btn">Borrow Now</button></div>
+<div class="book-card"><img src="https://covers.openlibrary.org/b/id/10569429-L.jpg"><h3>The Subtle Art of Not Giving a F*ck</h3><p>Mark Manson</p><button class="borrow-btn">Borrow Now</button></div>
+<div class="book-card"><img src="https://covers.openlibrary.org/b/id/10897932-L.jpg"><h3>Everything is F*cked</h3><p>Mark Manson</p><button class="borrow-btn">Borrow Now</button></div>
+
+<div class="book-card"><img src="https://covers.openlibrary.org/b/id/11220819-L.jpg"><h3>Ikigai</h3><p>Héctor García & Francesc Miralles</p><button class="borrow-btn">Borrow Now</button></div>
+<div class="book-card"><img src="https://covers.openlibrary.org/b/id/10375991-L.jpg"><h3>Grit</h3><p>Angela Duckworth</p><button class="borrow-btn">Borrow Now</button></div>
+<div class="book-card"><img src="https://covers.openlibrary.org/b/id/10772760-L.jpg"><h3>Outliers</h3><p>Malcolm Gladwell</p><button class="borrow-btn">Borrow Now</button></div>
+<div class="book-card"><img src="https://covers.openlibrary.org/b/id/10606076-L.jpg"><h3>Educated</h3><p>Tara Westover</p><button class="borrow-btn">Borrow Now</button></div>
+<div class="book-card"><img src="https://covers.openlibrary.org/b/id/11139130-L.jpg"><h3>Becoming</h3><p>Michelle Obama</p><button class="borrow-btn">Borrow Now</button></div>
+<div class="book-card"><img src="https://covers.openlibrary.org/b/id/11126143-L.jpg"><h3>The Psychology of Money</h3><p>Morgan Housel</p><button class="borrow-btn">Borrow Now</button></div>
+<div class="book-card"><img src="https://covers.openlibrary.org/b/id/10573145-L.jpg"><h3>Can’t Hurt Me</h3><p>David Goggins</p><button class="borrow-btn">Borrow Now</button></div>
+<div class="book-card"><img src="https://covers.openlibrary.org/b/id/10642955-L.jpg"><h3>Breath</h3><p>James Nestor</p><button class="borrow-btn">Borrow Now</button></div>
+<div class="book-card"><img src="https://covers.openlibrary.org/b/id/10021535-L.jpg"><h3>Dare to Lead</h3><p>Brené Brown</p><button class="borrow-btn">Borrow Now</button></div>
+<div class="book-card"><img src="https://covers.openlibrary.org/b/id/10878901-L.jpg"><h3>How to Win Friends & Influence People</h3><p>Dale Carnegie</p><button class="borrow-btn">Borrow Now</button></div>
+
+<div class="book-card"><img src="https://covers.openlibrary.org/b/id/10892493-L.jpg"><h3>Girl, Wash Your Face</h3><p>Rachel Hollis</p><button class="borrow-btn">Borrow Now</button></div>
+<div class="book-card"><img src="https://covers.openlibrary.org/b/id/10429398-L.jpg"><h3>Untamed</h3><p>Glennon Doyle</p><button class="borrow-btn">Borrow Now</button></div>
+<div class="book-card"><img src="https://covers.openlibrary.org/b/id/10339344-L.jpg"><h3>You Are a Badass</h3><p>Jen Sincero</p><button class="borrow-btn">Borrow Now</button></div>
+<div class="book-card"><img src="https://covers.openlibrary.org/b/id/10987971-L.jpg"><h3>The Midnight Library</h3><p>Matt Haig</p><button class="borrow-btn">Borrow Now</button></div>
+<div class="book-card"><img src="https://covers.openlibrary.org/b/id/10478495-L.jpg"><h3>The Silent Patient</h3><p>Alex Michaelides</p><button class="borrow-btn">Borrow Now</button></div>
+
+<div class="book-card"><img src="https://covers.openlibrary.org/b/id/10791826-L.jpg"><h3>The 5 AM Club</h3><p>Robin Sharma</p><button class="borrow-btn">Borrow Now</button></div>
+<div class="book-card"><img src="https://covers.openlibrary.org/b/id/10413699-L.jpg"><h3>The Monk Who Sold His Ferrari</h3><p>Robin Sharma</p><button class="borrow-btn">Borrow Now</button></div>
+<div class="book-card"><img src="https://covers.openlibrary.org/b/id/11019150-L.jpg"><h3>Who Moved My Cheese?</h3><p>Spencer Johnson</p><button class="borrow-btn">Borrow Now</button></div>
+<div class="book-card"><img src="https://covers.openlibrary.org/b/id/10700965-L.jpg"><h3>Drive</h3><p>Daniel H. Pink</p><button class="borrow-btn">Borrow Now</button></div>
+<div class="book-card"><img src="https://covers.openlibrary.org/b/id/10703844-L.jpg"><h3>Crushing It!</h3><p>Gary Vaynerchuk</p><button class="borrow-btn">Borrow Now</button></div>
+
+<div class="book-card"><img src="https://covers.openlibrary.org/b/id/10872999-L.jpg"><h3>Steal Like an Artist</h3><p>Austin Kleon</p><button class="borrow-btn">Borrow Now</button></div>
+<div class="book-card"><img src="https://covers.openlibrary.org/b/id/11010538-L.jpg"><h3>Show Your Work!</h3><p>Austin Kleon</p><button class="borrow-btn">Borrow Now</button></div>
+<div class="book-card"><img src="https://covers.openlibrary.org/b/id/10865422-L.jpg"><h3>Rework</h3><p>Jason Fried & David Heinemeier Hansson</p><button class="borrow-btn">Borrow Now</button></div>
+<div class="book-card"><img src="https://covers.openlibrary.org/b/id/10261224-L.jpg"><h3>Zero to One</h3><p>Peter Thiel</p><button class="borrow-btn">Borrow Now</button></div>
+<div class="book-card"><img src="https://covers.openlibrary.org/b/id/11111987-L.jpg"><h3>Hooked</h3><p>Nir Eyal</p><button class="borrow-btn">Borrow Now</button></div>
+<div class="book-card">
+    <img src="https://covers.openlibrary.org/b/id/8279251-L.jpg" alt="A Brief History of Time">
+    <h4>A Brief History of Time</h4>
+    <p>by Stephen Hawking</p>
+    <button class="borrow-btn">Borrow Now</button>
+  </div>
+  
+  <div class="book-card">
+    <img src="https://covers.openlibrary.org/b/id/13252879-L.jpg" alt="The Selfish Gene">
+    <h4>The Selfish Gene</h4>
+    <p>by Richard Dawkins</p>
+    <button class="borrow-btn">Borrow Now</button>
+  </div>
+  
+  <div class="book-card">
+    <img src="https://covers.openlibrary.org/b/id/8319257-L.jpg" alt="The Elegant Universe">
+    <h4>The Elegant Universe</h4>
+    <p>by Brian Greene</p>
+    <button class="borrow-btn">Borrow Now</button>
+  </div>
+  
+  <div class="book-card">
+    <img src="https://covers.openlibrary.org/b/id/8226196-L.jpg" alt="Cosmos">
+    <h4>Cosmos</h4>
+    <p>by Carl Sagan</p>
+    <button class="borrow-btn">Borrow Now</button>
+  </div>
+  
+  <div class="book-card">
+    <img src="https://covers.openlibrary.org/b/id/11110201-L.jpg" alt="Thinking, Fast and Slow">
+    <h4>Thinking, Fast and Slow</h4>
+    <p>by Daniel Kahneman</p>
+    <button class="borrow-btn">Borrow Now</button>
+  </div>
+   
+</div>
+</section>
+  </main>
+</div>
+</main>
+
+<script>
+  const searchInput = document.getElementById('searchInput');
+  const bookCards = document.querySelectorAll('.book-card');
+
+  searchInput.addEventListener('input', () => {
+    const query = searchInput.value.toLowerCase();
+    bookCards.forEach(card => {
+      const title = card.querySelector('h3').textContent.toLowerCase();
+      const author = card.querySelector('p').textContent.toLowerCase();
+      card.style.display = title.includes(query) || author.includes(query) ? "block" : "none";
+    });
+  });
+</script>
+</body>
+</html>
+</body>
+</html>

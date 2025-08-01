@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Available Books</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <nav>
+    <a href="/">Home</a>
+    <a href="/available">Available Books</a>
+  </nav>
+
+  <h2>Available Books</h2>
+
+  <div class="book-grid">
+    {% for title, author, image in books %}
+      <div class="book-card">
+        <img src="{{ image }}" alt="{{ title }}">
+        <h3>{{ title }}</h3>
+        <p>By {{ author }}</p>
+        <form method="POST" action="/borrow">
+          <input type="hidden" name="title" value="{{ title }}">
+          <input type="text" name="user" placeholder="Your Name" required>
+          <button type="submit">Borrow Now</button>
+        </form>
+      </div>
+    {% endfor %}
+  </div>
+</body>
+</html>
